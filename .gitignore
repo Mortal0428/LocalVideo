@@ -63,3 +63,6 @@ backend/storage/uploads/*
 !backend/storage/uploads/.gitkeep
 backend/storage/rag_graph/*
 !backend/storage/rag_graph/.gitkeep
+
+# secrets
+**/.env
